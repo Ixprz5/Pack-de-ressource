@@ -1,0 +1,12 @@
+name: Falanosia
+version: 1.0
+main: fr.emyxtrm.falanosia.Falanosia
+api-version: '1.21'
+author: EmyXtrm
+description: Plugin de boss pour le serveur Falanosia.
+commands:
+  falanosia:
+    description: Commande principale du plugin Falanosia.
+    usage: /<command> [spawn]
+    permission: falanosia.admin
+    aliases: [fala]
