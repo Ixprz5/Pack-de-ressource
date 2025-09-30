@@ -1,0 +1,150 @@
+/* Global Styles */
+body {
+    background-color: #141414;
+    color: #fff;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    color: #fff;
+    text-decoration: none;
+}
+
+/* Header and Navigation */
+header {
+    padding: 20px 50px;
+    background-color: transparent;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 10;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #e50914;
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.nav-links .btn {
+    margin-left: 15px;
+}
+
+.btn {
+    padding: 8px 20px;
+    border-radius: 3px;
+    font-size: 1rem;
+    text-transform: capitalize;
+}
+
+.btn-login {
+    background-color: transparent;
+    border: 1px solid #fff;
+}
+
+.btn-signup {
+    background-color: #e50914;
+    border: 1px solid #e50914;
+}
+
+/* Hero Section */
+.hero {
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(to top, rgba(0,0,0,0.8) 0, rgba(0,0,0,0) 60%, rgba(0,0,0,0.8) 100%), url('https://assets.nflxext.com/ffe/siteui/vlv3/9d3533b2-0e2b-40b2-95e0-ecd7979cc88a/2ca9489b-3792-4a7c-8519-9f893821636b/FR-fr-20240311-popsignuptwoweeks-perspective_alpha_website_large.jpg') no-repeat center center/cover;
+}
+
+.hero-content h2 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 1.5rem;
+}
+
+/* Media Grid */
+.media-grid {
+    padding: 20px 50px;
+}
+
+.media-grid h3 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+/* Auth Pages (Login/Signup) */
+.auth-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://assets.nflxext.com/ffe/siteui/vlv3/9d3533b2-0e2b-40b2-95e0-ecd7979cc88a/2ca9489b-3792-4a7c-8519-9f893821636b/FR-fr-20240311-popsignuptwoweeks-perspective_alpha_website_large.jpg') no-repeat center center/cover;
+}
+
+.auth-form-container {
+    background-color: rgba(0, 0, 0, 0.75);
+    padding: 60px;
+    border-radius: 4px;
+    width: 100%;
+    max-width: 450px;
+}
+
+.auth-form-container h2 {
+    font-size: 2rem;
+    margin-bottom: 25px;
+}
+
+.auth-form-container form input {
+    width: 100%;
+    padding: 16px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 4px;
+    background-color: #333;
+    color: #fff;
+    box-sizing: border-box;
+}
+
+.btn-primary {
+    width: 100%;
+    padding: 16px;
+    background-color: #e50914;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.form-help {
+    text-align: right;
+    margin-top: 10px;
+}
+
+.auth-switch {
+    margin-top: 40px;
+    color: #737373;
+}
+
+.auth-switch a {
+    font-weight: bold;
+}
+
+.logo-link {
+    text-decoration: none;
+}
